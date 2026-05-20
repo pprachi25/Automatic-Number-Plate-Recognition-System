@@ -92,3 +92,12 @@ https://www.kaggle.com/datasets/andrewmvd/car-plate-detection
 - First run will download EasyOCR model (~100MB) automatically
 - GPU not required; CPU inference works fine for real-time use
 - For production: add YOLO-based plate detection for better accuracy on difficult angles
+
+
+## Screenshorts of Project
+<img width="1890" height="914" alt="image" src="https://github.com/user-attachments/assets/7b9a5020-446e-4f24-b925-d0745a2eba81" />
+<img width="1919" height="1022" alt="image" src="https://github.com/user-attachments/assets/0053d0e9-d426-4a83-bfe3-fd0e2aca9390" />
+<img width="1919" height="972" alt="image" src="https://github.com/user-attachments/assets/439f4ed7-e3ed-4dfe-88ab-b00c96fcc48e" />
+
+
+
